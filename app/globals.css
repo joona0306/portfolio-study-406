@@ -1,0 +1,46 @@
+/* @import url("https://cdn.jsdelivr.net/npm/galmuri@latest/dist/galmuri.css"); */
+@import "tailwindcss";
+
+/* @font-face {
+ font-family: "KkuBulLim";
+ src: url("https://cdn.jsdelivr.net/gh/projectnoonnu/2410-1@1.0/BMkkubulimTTF-Regular.woff2")
+  format("woff2");
+ font-weight: normal;
+ font-display: swap;
+} */
+
+@theme {
+ --color-background: #000000; /* 바탕 */
+ --color-foreground: #ffffff; /* 글자 21:1 */
+ --color-primary: #ffa31a; /* 브랜드 색 앰버 10.5:1 */
+ --color-accent: #2e2e2e; /* 마우스를 올리 버튼 배경, 푸터 위에 선 */
+ --color-muted-foreground: #a3a3a3; /* 보조 글자 */
+ --color-border: #4f4f4f; /* 테두리 */
+
+ --font-kkuBulLim: "KkuBulLim", sans-serif; /* 꾸불림 글꼴 */
+ --font-galmuri: "Galmuri11", sans-serif; /* 갈무리 700 글꼴 */
+}
+
+@theme inline {
+ --font-sans: var(--font-pretendard);
+ /* --font-chosun: var(--font-chosun); */
+}
+
+@layer base {
+ :root {
+  color-scheme: dark;
+ }
+
+ body {
+  background-color: var(--color-background);
+  color: var(--color-foreground);
+  word-break: keep-all;
+  overflow-wrap: anywhere;
+ }
+
+ /* 키보드로 옮겨 간 곳에 흰 테두리 */
+ :focus-visible {
+  outline: 2px solid var(--color-foreground);
+  outline-offset: 3px;
+ }
+}
