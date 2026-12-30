@@ -39,12 +39,19 @@ export default function PosterCard({ work }: PosterCardProps) {
      </span>
     )}
     {work.duration && (
-     <span className="absolute right-2 bottom-2 rounded-sm bg-background/70 px-2 py-1 text-sm leading-none font-semibold tabular-nums">
+     <span
+      className="absolute right-2 bottom-2 rounded-sm 
+     bg-background/70 px-2 py-1 text-sm leading-none font-semibold 
+     tabular-nums"
+     >
       {work.duration}
      </span>
     )}
    </div>
-   <p className="mt-2 truncate font-semibold text-muted-foreground group-hover:text-foreground">
+   <p
+    className="mt-2 truncate font-semibold text-muted-foreground 
+   group-hover:text-foreground"
+   >
     {work.title}
    </p>
   </Link>
