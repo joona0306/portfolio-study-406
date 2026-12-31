@@ -13,7 +13,7 @@ export default async function WorksPage({ searchParams }: PageProps<"/works">) {
   : works;
 
  return (
-  <div className="flex flex-col gap-6 px-4 pt-31.5 lg:px-12">
+  <div className="flex flex-col gap-6 px-4 pt-31.5 lg:px-12 2xl:px-16">
    <h1 className="text-3xl leading-tight font-extrabold lg:text-5xl">
     {current ? current.label : "전체 작업"}
    </h1>

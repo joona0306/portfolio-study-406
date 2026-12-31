@@ -5,7 +5,7 @@ export function SiteFooter() {
  return (
   <footer
    className="
-    mt-10 border-t border-accent px-4 py-10 lg:mt-12.5 lg:px-12"
+    mt-10 border-t border-accent px-4 py-10 lg:mt-12.5 lg:px-12 2xl:px-16"
   >
    <ul
     className="

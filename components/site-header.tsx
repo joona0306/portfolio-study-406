@@ -22,7 +22,7 @@ export function SiteHeader() {
   <header className="fixed inset-x-0 top-0 z-40 bg-background">
    <div
     className="flex h-17.5 items-center gap-3 px-4
-    sm:gap-6 lg:gap-10 lg:px-12"
+    sm:gap-6 lg:gap-12 lg:px-16"
    >
     <Link
      href="/"
